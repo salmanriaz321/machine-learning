@@ -9,7 +9,9 @@ df = pd.read_csv("insurance_data.csv")
 
 print(df.head())
 
-plt.scatter(df.age, df.bought_insurance,marker='+', color='red')
+plt.scatter(df.age, df.bought_insurance,marker='+
+
+', color='red')
 plt.xlabel("Age")
 plt.ylabel("Bought Insurance")
 plt.show()
